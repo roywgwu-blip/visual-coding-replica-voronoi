@@ -53,3 +53,42 @@ python3 replicate.py --input <any-image> --out-dir out
 bolder mosaic, more cells for a finer one. Every density is measured and
 drawn directly from the original image, never stacked on top of a
 previous replica.
+
+---
+
+## English
+
+Every replica in this repository is drawn by **pure code** — no AI image
+model, no API, no agent, no login, and the original bitmap is never pasted
+or embedded. The program measures edges and detail, scatters 72,000 seed
+points where the picture needs them, and draws each Voronoi cell as a
+flat-coloured polygon. Any image in, one command out, reproducible.
+Copyright (c) Fuzhou Yingzhi Technology Co., Ltd.
+
+## 中文
+
+这个仓库里的每一张复刻图，都是**纯代码画出来的**：不用 AI 生图模型、
+不调 API、不用智能体、不登录，原图也不会被贴进或嵌进结果里。程序先量
+出画面哪里有边缘和细节，再把 72000 个种子点撒到需要的地方，最后把每个
+沃罗诺伊色块画成一块纯色多边形。任意一张图进来，一条命令出去，同种子
+结果一模一样。版权归福州影智科技有限公司所有，由本公司制作。
+
+## 日本語
+
+このリポジトリの複製画像はすべて**純粋なコードで描かれています**。
+AI画像モデルもAPIもエージェントもログインも使わず、原画像を貼り付けたり
+埋め込んだりもしません。プログラムが輪郭と細部を測り、必要な場所に
+72,000個のシード点を置き、各ボロノイセルを単色の多角形として描きます。
+どんな画像でも、コマンド一つで再現可能な複製が得られます。
+著作権は福州影智科技有限公司に帰属します。
+
+## Русский
+
+Каждая реплика в этом репозитории нарисована **чистым кодом** — без
+ИИ-модели изображений, без API, без агента и без входа в аккаунт, а
+исходный битмап никогда не вставляется и не встраивается в результат.
+Программа измеряет края и детали, распределяет 72 000 точек там, где они
+нужны картине, и рисует каждую ячейку Вороного как одноцветный
+многоугольник. Любое изображение на входе — одна команда на выходе,
+результат воспроизводим. Авторские права принадлежат Fuzhou Yingzhi
+Technology Co., Ltd. (福州影智科技有限公司).
