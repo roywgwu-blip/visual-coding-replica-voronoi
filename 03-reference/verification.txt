@@ -1,0 +1,4 @@
+Clean-directory verification: python3 replicate.py --input orig-03-fox.jpg --out-dir out
+defaults cells=72000 width=1024 seed=20261229
+metrics MAE 3.66 RMSE 7.27 PSNR 30.9 SSIM 0.91, replica 830850 bytes.
+Dependencies numpy 1.26.4 Pillow 10.2.0 scipy 1.11.4 Python 3.12.3.
